@@ -1,0 +1,2 @@
+# NEET-Chemistry-Classification-of-Elements-Periodicity-MCQs-Medium-Level-Concept-Based-Practice-Set
+Practice medium-level NEET MCQs from the Classification of Elements &amp; Periodicity in Properties chapter. Revise important concepts like atomic radius, ionization energy, electronegativity, electron affinity, and periodic trends across periods and groups to strengthen conceptual understanding and exam-level problem solving.
